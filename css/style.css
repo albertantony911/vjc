@@ -722,6 +722,9 @@
   .m-0 {
     margin: calc(var(--spacing) * 0);
   }
+  .m-2 {
+    margin: calc(var(--spacing) * 2);
+  }
   .m-auto {
     margin: auto;
   }
@@ -797,9 +800,6 @@
   .mt-\[0\.2rem\] {
     margin-top: 0.2rem;
   }
-  .mt-\[3svh\] {
-    margin-top: 3svh;
-  }
   .mt-\[10svh\] {
     margin-top: 10svh;
   }
@@ -808,6 +808,9 @@
   }
   .mt-\[1svh\] {
     margin-top: 1svh;
+  }
+  .mt-\[3svh\] {
+    margin-top: 3svh;
   }
   .mt-auto {
     margin-top: auto;
@@ -948,6 +951,10 @@
     width: calc(var(--spacing) * 28);
     height: calc(var(--spacing) * 28);
   }
+  .size-34 {
+    width: calc(var(--spacing) * 34);
+    height: calc(var(--spacing) * 34);
+  }
   .size-\[1\.5svh\] {
     width: 1.5svh;
     height: 1.5svh;
@@ -955,6 +962,10 @@
   .size-\[2\.5svh\] {
     width: 2.5svh;
     height: 2.5svh;
+  }
+  .size-\[9rem\] {
+    width: 9rem;
+    height: 9rem;
   }
   .size-\[20svw\] {
     width: 20svw;
@@ -971,10 +982,6 @@
   .size-\[4vw\] {
     width: 4vw;
     height: 4vw;
-  }
-  .size-\[9rem\] {
-    width: 9rem;
-    height: 9rem;
   }
   .size-\[65svh\] {
     width: 65svh;
@@ -1049,6 +1056,9 @@
   }
   .h-40 {
     height: calc(var(--spacing) * 40);
+  }
+  .h-64 {
+    height: calc(var(--spacing) * 64);
   }
   .h-\[0\.15rem\] {
     height: 0.15rem;
@@ -1181,6 +1191,9 @@
   }
   .w-56 {
     width: calc(var(--spacing) * 56);
+  }
+  .w-64 {
+    width: calc(var(--spacing) * 64);
   }
   .w-80 {
     width: calc(var(--spacing) * 80);
@@ -1578,15 +1591,6 @@
   .rounded-\[1\.5rem\] {
     border-radius: 1.5rem;
   }
-  .rounded-\[10svw\] {
-    border-radius: 10svw;
-  }
-  .rounded-\[14px\] {
-    border-radius: 14px;
-  }
-  .rounded-\[1rem\] {
-    border-radius: 1rem;
-  }
   .rounded-\[2\.5rem\] {
     border-radius: 2.5rem;
   }
@@ -1598,9 +1602,6 @@
   }
   .rounded-\[2\.8rem\] {
     border-radius: 2.8rem;
-  }
-  .rounded-\[24px\] {
-    border-radius: 24px;
   }
   .rounded-\[2rem\] {
     border-radius: 2rem;
@@ -1620,8 +1621,20 @@
   .rounded-\[4svh\] {
     border-radius: 4svh;
   }
+  .rounded-\[10svw\] {
+    border-radius: 10svw;
+  }
+  .rounded-\[14px\] {
+    border-radius: 14px;
+  }
+  .rounded-\[1rem\] {
+    border-radius: 1rem;
+  }
   .rounded-\[6svh\] {
     border-radius: 6svh;
+  }
+  .rounded-\[24px\] {
+    border-radius: 24px;
   }
   .rounded-full {
     border-radius: calc(infinity * 1px);
@@ -2204,9 +2217,6 @@
   .text-\[12px\] {
     font-size: 12px;
   }
-  .text-\[13px\] {
-    font-size: 13px;
-  }
   .text-\[14px\] {
     font-size: 14px;
   }
@@ -2384,6 +2394,13 @@
   }
   .uppercase {
     text-transform: uppercase;
+  }
+  .italic {
+    font-style: italic;
+  }
+  .ordinal {
+    --tw-ordinal: ordinal;
+    font-variant-numeric: var(--tw-ordinal,) var(--tw-slashed-zero,) var(--tw-numeric-figure,) var(--tw-numeric-spacing,) var(--tw-numeric-fraction,);
   }
   .line-through {
     text-decoration-line: line-through;
@@ -4254,6 +4271,11 @@
       height: calc(var(--spacing) * 40);
     }
   }
+  .md\:h-80 {
+    @media (width >= 48rem) {
+      height: calc(var(--spacing) * 80);
+    }
+  }
   .md\:h-\[42px\] {
     @media (width >= 48rem) {
       height: 42px;
@@ -4317,6 +4339,11 @@
   .md\:w-72 {
     @media (width >= 48rem) {
       width: calc(var(--spacing) * 72);
+    }
+  }
+  .md\:w-80 {
+    @media (width >= 48rem) {
+      width: calc(var(--spacing) * 80);
     }
   }
   .md\:w-\[0\.15rem\] {
@@ -5323,17 +5350,10 @@
       }
     }
   }
-  .portrait\:sm\:px-\[3svw\] {
+  .portrait\:sm\:px-\[7svw\] {
     @media (orientation: portrait) {
       @media (width >= 40rem) {
-        padding-inline: 3svw;
-      }
-    }
-  }
-  .portrait\:sm\:px-\[3vw\] {
-    @media (orientation: portrait) {
-      @media (width >= 40rem) {
-        padding-inline: 3vw;
+        padding-inline: 7svw;
       }
     }
   }
@@ -5351,10 +5371,17 @@
       }
     }
   }
-  .portrait\:sm\:px-\[7svw\] {
+  .portrait\:sm\:px-\[3svw\] {
     @media (orientation: portrait) {
       @media (width >= 40rem) {
-        padding-inline: 7svw;
+        padding-inline: 3svw;
+      }
+    }
+  }
+  .portrait\:sm\:px-\[3vw\] {
+    @media (orientation: portrait) {
+      @media (width >= 40rem) {
+        padding-inline: 3vw;
       }
     }
   }
@@ -6500,6 +6527,26 @@ img, svg {
   inherits: false;
 }
 @property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ordinal {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-slashed-zero {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-figure {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-spacing {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-fraction {
   syntax: "*";
   inherits: false;
 }
